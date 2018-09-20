@@ -10,11 +10,11 @@ This contract is used to give the limit/cap to the number of tokens to be mint. 
 ## * PausableToken:
 This contract is used to pause/unpause the transfer, transferfrom functionality in a token.
 ## * RBACMintable Token:
-This contract is used to add mint functionality in the token also provide the way to add a user who can have mint priviledges to mint the tokens.
+This contract is used to add mint functionality in the token also provide the way to add a user who can have mint privileges to mint the tokens.
 ## * TokenTimeLock Token:
 TokenTimelock is a token holder contract that will allow a beneficiary to extract the tokens after a given release time. That means a user can only withdraw their tokens after the release time.
 ## * StandardBurnable Token:
-This contract is similar to that of Burnable Token but adds the functionality of burn token from specified address.
+This contract is similar to that of Burnable Token but adds the functionality of burn token from a specified address.
 
 ***
 
