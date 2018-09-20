@@ -18,10 +18,26 @@ This contract is similar to that of Burnable Token but adds the functionality of
 
 ***
 
+***
+
 # CrowdSale Contracts
-## * Finalizable CrowdSale:
-This contract is used to apply some our personal logic before initiating the crowdsale.
-## * PostDelivery CrowdSale:
+## * FinalizableCrowdSale:
+This contract is used to apply some of our personal logic before initiating the crowdsale.
+## * PostDeliveryCrowdSale:
 This contract is used to apply the provision that user will get the tokens after the end of the sale, not immediately the user sends the ETH to contract address.
-## * Refundable CrowdSale:
+## * RefundableCrowdSale:
 This contract is used to apply the provision that user will get their ETH back if the funding goal is not reached.
+## * AllowanceCrowdSale:
+This contract is used to allow crowdsale contract the approvance of tokens to be spent on behalf of owner @ the time of Sale.
+## * MintedCrowdSale:
+This contract is used to apply the provision that respected amount of tokens to be mined according to the ETH spend by the user to crowdsale address.
+## * IncreasingPriceCrowdSale:
+This contract is used to set the price of a token at different intervals of the CrowdSale.
+## * WhitelistedCrowdSale:
+This contract is used to set the rule that only whitelisted addresses/users can participate in Crowdsale. This is used generally in the case of KYC/AML tasks.
+## * TimedCrowdsale:
+This contract is used to set the opening time and closing time of the CrowdSale.
+## * CappedCrowdsale:
+This contract is used to restrict users to buy a specific amount of tokens only.
+## * IndividuallyCappedCrowdsale:
+This contract is used to restrict a particular user to buy a specific amount of tokens only.
