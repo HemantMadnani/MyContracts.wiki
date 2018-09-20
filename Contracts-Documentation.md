@@ -13,3 +13,15 @@ This contract is used to pause/unpause the transfer, transferFrom functionality 
 This contract is used to add mint functionality in the token also provide the way to add a user who can have mint priviledges to mint the tokens.
 ## * TokenTimeLock Token:
 TokenTimelock is a token holder contract that will allow a beneficiary to extract the tokens after a given release time. That means user can only withdraw their tokens after the release time.
+## * StandardBurnable Token:
+This contract is similar to that of Burnable Token but adds the functionality of burn token from specified address.
+
+***
+
+# CrowdSale Contracts
+## * Finalizable CrowdSale:
+This contract is used to apply some our personal logic before initiating the crowdsale.
+## * PostDelivery CrowdSale:
+This contract is used to apply the provision that user will get the tokens after the end of the sale, not immediately the user sends the ETH to contract address.
+## * Refundable CrowdSale:
+This contract is used to apply the provision that user will get their ETH back if the funding goal is not reached.
