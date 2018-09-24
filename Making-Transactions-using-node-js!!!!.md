@@ -565,7 +565,7 @@ app.get("/mineTokens",function(req,res){
 res.sendFile(__dirname+"/mineTokens.html");
 });
 
-
+//used to check whether address is ethereum address or not
 app.post("/verify",function(req,res){
 
 var result = web3.utils.isAddress(req.body.addr);
