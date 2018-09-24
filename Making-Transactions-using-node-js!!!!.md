@@ -534,7 +534,7 @@ contractFunction.estimateGas({from: account}).then((gasAmount) => {
     const serializedTx = tx.serialize();
 
    web3.eth.sendSignedTransaction('0x' + serializedTx.toString('hex'),function(errr){
-   	if (errr) return res.send(errr.message.toString());
+   	if (errr) return res.send(JSON.stringify(errr.message.toString()));
    	
    }).on('receipt', receipt => {
       console.log(receipt);
@@ -565,6 +565,13 @@ app.get("/mineTokens",function(req,res){
 res.sendFile(__dirname+"/mineTokens.html");
 });
 
+
+app.post("/verify",function(req,res){
+
+var result = web3.utils.isAddress(req.body.addr);
+return res.send(JSON.stringify(result));
+
+});
 
 app.post("/transfer",function(req, res)
 {
@@ -608,7 +615,7 @@ contractFunction.estimateGas({from: account}).then((gasAmount) => {
     const serializedTx = tx.serialize();
 
    web3.eth.sendSignedTransaction('0x' + serializedTx.toString('hex'),function(errr){
-   	if (errr) return res.send(errr.message.toString());
+   	if (errr) return res.send(JSON.stringify(errr.message.toString()));
    	
    }).on('receipt', receipt => {
       console.log(receipt);
